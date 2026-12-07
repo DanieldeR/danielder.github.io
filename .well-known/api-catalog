@@ -1,0 +1,30 @@
+{
+  "linkset": [
+    {
+      "anchor": "https://derepentigny.ca/.well-known/api-catalog",
+      "item": [
+        {
+          "href": "https://derepentigny.ca/.well-known/search",
+          "title": "Search for Agents: send ?q=<question>, get the most relevant passages from this site as Markdown"
+        }
+      ]
+    },
+    {
+      "anchor": "https://derepentigny.ca/.well-known/search",
+      "service-doc": [
+        {
+          "href": "https://derepentigny.ca/.well-known/search",
+          "type": "text/markdown",
+          "title": "Usage: GET without parameters returns these instructions"
+        }
+      ],
+      "describedby": [
+        {
+          "href": "https://derepentigny.ca/llms.txt",
+          "type": "text/markdown",
+          "title": "Everything about Daniel de Repentigny in one file"
+        }
+      ]
+    }
+  ]
+}
