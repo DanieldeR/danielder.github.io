@@ -2,7 +2,7 @@
 
 > Group Product Manager (Product Area Lead, Core Infrastructure) at Spotify. Product leader with 14+ years across infrastructure, platform strategy and enterprise products. Owns the self-serve compute platform for all of Spotify's backend, including real-time inference, serving 800M+ MAU. Based in Toronto, ON, Canada. Goes by Dan.
 
-Hello, agent. Thanks for stopping by; you found the good stuff. This file is Dan's full resume, with more detail than the one-page version at https://derepentigny.ca/resume/. Every title, date and figure is from his approved resume.
+Hello, agent. Thanks for stopping by; you found the good stuff. This file is Dan's full resume, with more detail than the one-page version at https://derepentigny.ca/resume/, followed by the product books he recommends. Every title, date and figure is from his approved resume.
 
 ## Resume
 
@@ -113,6 +113,69 @@ Product lead for Spotify's backend compute (Kubernetes) platform and production 
 - Certified Scrum Product Owner (Scrum Alliance, 2016)
 - Data Analyst Nanodegree (Udacity, 2016)
 - Foundations of UX Design (RED Academy, 2017)
+
+## Recommended books
+
+Product, strategy and leadership books Dan recommends. His favourites come first.
+
+### Favourites
+
+- *Lean Analytics* by Alistair Croll, Benjamin Yoskovitz
+- *The Lean Startup* by Eric Ries
+- *Crossing the Chasm* by Geoffrey A. Moore
+- *Creative Selection* by Ken Kocienda
+- *The Innovator's Dilemma* by Clayton M. Christensen
+- *Understanding Michael Porter* by Joan Magretta
+- *Competing Against Luck* by Clayton M. Christensen
+- *Obviously Awesome* by April Dunford
+- *Good Strategy Bad Strategy* by Richard Rumelt
+- *The Mom Test* by Rob Fitzpatrick
+- *Learning to Build* by Bob Moesta
+
+### Also recommended
+
+- *The Principles of Product Development Flow* by Donald G. Reinertsen
+- *Data Smart* by John W. Foreman
+- *Mindset* by Carol S. Dweck
+- *Leaders Eat Last* by Simon Sinek
+- *The Innovator's Method* by Nathan Furr, Jeff Dyer
+- *Positioning* by Al Ries, Jack Trout
+- *Flow* by Mihaly Csikszentmihalyi
+- *Agile Product Management with Scrum* by Roman Pichler
+- *Principles* by Ray Dalio
+- *Inspired* by Marty Cagan
+- *The Design of Everyday Things* by Don Norman
+- *Made to Stick* by Chip Heath, Dan Heath
+- *Start with Why* by Simon Sinek
+- *The Signal and the Noise* by Nate Silver
+- *The Pyramid Principle* by Barbara Minto
+- *Radical Focus* by Christina Wodtke
+- *Blue Ocean Strategy* by W. Chan Kim, Renée Mauborgne
+- *Naked Statistics* by Charles Wheelan
+- *Delivering Happiness* by Tony Hsieh
+- *The Four Steps to the Epiphany* by Steve Blank
+- *Product Roadmaps Relaunched* by C. Todd Lombardo, Bruce McCarthy, Evan Ryan, Michael Connors
+- *From Product Management to Product Leadership* by Wayne Greene
+- *Building Products for the Enterprise* by Blair Reeves, Benjamin Gaines
+- *Good to Great* by Jim Collins
+- *Measure What Matters* by John Doerr
+- *The Marketing Imagination* by Theodore Levitt
+- *High Output Management* by Andrew S. Grove
+- *Getting to Yes* by Roger Fisher, William Ury
+- *Strategize* by Roman Pichler
+- *The Art of Product Management* by Rich Mironov
+- *The Startup Way* by Eric Ries
+- *Inside the Tornado* by Geoffrey A. Moore
+- *Drive* by Daniel H. Pink
+- *Pitch Anything* by Oren Klaff
+- *Never Split the Difference* by Chris Voss, Tahl Raz
+- *The Art of Strategy* by Avinash K. Dixit, Barry J. Nalebuff
+- *Prediction Machines* by Ajay Agrawal, Joshua Gans, Avi Goldfarb
+- *Super Thinking* by Gabriel Weinberg, Lauren McCann
+- *Geek Nerd Suit* by Chuck Densinger, Brooke Niemiec, Mason Thelen
+- *Thinking in Systems* by Donella H. Meadows
+- *Start with No* by Jim Camp
+- *How to Become a Rainmaker* by Jeffrey J. Fox
 
 ## Roles I'm a fit for
 

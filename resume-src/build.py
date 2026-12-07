@@ -5,7 +5,7 @@ Writes:
   resume/index.html  the one-page resume as a web page, with a Download PDF button
   resume.pdf         that page printed by headless Chrome/Edge, so the page and the PDF match
   resume.md          the full resume (every web entry) as markdown
-  llms.txt           llms_head.md + the full resume + llms_tail.md
+  llms.txt           llms_head.md + the full resume + recommended books (books.json) + llms_tail.md
 Each entry in resume.json has "only": null (everywhere), "print" (one-page only) or "screen"
 (full resume only).
 Needs pypdf (pip install pypdf) and Chrome or Edge. Fails if the PDF is not exactly one page,
@@ -237,7 +237,13 @@ open(os.path.join(ROOT, "resume.md"), "w", encoding="utf-8", newline="\n").write
 
 head = open(os.path.join(HERE, "llms_head.md"), encoding="utf-8").read().rstrip("\n")
 tail = open(os.path.join(HERE, "llms_tail.md"), encoding="utf-8").read().rstrip("\n")
-llms = "\n".join([head, "", "## Resume", "", contact_line, ""] + full_resume_md("###") + [tail, ""])
+books = json.load(open(os.path.join(HERE, "books.json"), encoding="utf-8"))["books"]
+book_line = lambda b: f"- *{b['title']}* by {b['authors']}"
+books_md = (["## Recommended books", "",
+             "Product, strategy and leadership books Dan recommends. His favourites come first.", "",
+             "### Favourites", ""] + [book_line(b) for b in books if b["favourite"]] +
+            ["", "### Also recommended", ""] + [book_line(b) for b in books if not b["favourite"]] + [""])
+llms = "\n".join([head, "", "## Resume", "", contact_line, ""] + full_resume_md("###") + books_md + [tail, ""])
 llms = re.sub(r"\n{3,}", "\n\n", llms)
 open(os.path.join(ROOT, "llms.txt"), "w", encoding="utf-8", newline="\n").write(llms)
 
