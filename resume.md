@@ -94,11 +94,8 @@ Product lead for Spotify's backend compute (Kubernetes) platform and production 
 ### Teaching
 
 - **BrainStation** – Product Management Instructor (2025 – present)
-- **University of Texas at Austin** – Product Management Instructor (2021 – 2022)
-- **University of Toronto SCS** – Data Science & Analytics Instructor (2019 – 2022)
-- Taught 5+ cohorts (~300 students) at U of T SCS
-- Taught a 15-student product management cohort at UT Austin
-- Taught U of T SCS's 24-week, part-time Data Analytics Boot Camp (powered by Trilogy Education, a 2U brand): Excel and VBA; Python (NumPy, Pandas, Matplotlib, APIs, Beautiful Soup); SQL, PostgreSQL, MongoDB and ETL; web visualization (HTML, CSS, JavaScript, D3, Leaflet); R; Tableau, Hadoop, machine learning and neural networks; and a team capstone project
+- **University of Texas at Austin** – Product Management Instructor (2021 – 2022): taught a 15-student product management cohort
+- **University of Toronto SCS** – Data Science & Analytics Instructor (2019 – 2022): taught 5+ cohorts (~300 students) of the 24-week Data Analytics Boot Camp, covering Python, SQL and databases, JavaScript and D3, R, Tableau, and machine learning
 - Managed teaching assistants and gave students 1:1 career coaching and resume feedback
 - Active mentor in the Toronto product community
 

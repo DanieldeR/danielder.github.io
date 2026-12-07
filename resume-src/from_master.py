@@ -128,8 +128,9 @@ data = {
             {"label": "Talks", "items": items([
                 ("talk-gcn26", "P"), ("talk-kubecon24", "P"), ("talk-tpma26", "P"), ("talk-ai-framework", "S")])},
             {"label": "Teaching", "items": items([
-                ("teach-brainstation", "P"), ("teach-ut", "P"), ("teach-uoft", "P"),
-                ("teach-uoft-scale", "S"), ("teach-ut-cohort", "S"), ("teach-uoft-curriculum", "S"),
+                ("teach-brainstation", "P"),
+                ("teach-ut", "PO"), ("teach-ut-full", "S"),
+                ("teach-uoft", "PO"), ("teach-uoft-full", "S"),
                 ("teach-coaching", "S"), ("mentor-community", "S")])},
         ]},
         {"heading": "Skills & Languages", "only": "screen", "groups": [
