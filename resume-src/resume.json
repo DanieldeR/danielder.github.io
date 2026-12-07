@@ -330,9 +330,29 @@
      "label": "Talks",
      "items": [
       {
+       "id": "talk-tpma26",
+       "t": "**TPMA 2026 (workshop)** – [Abductive Product Thinking: The Job AI Can't Take](https://www.tpma.ca/event/abductive-product-thinking-the-job-ai-cant-take)",
+       "only": null
+      },
+      {
+       "id": "talk-tpc26",
+       "t": "**Toronto Product Con 2026 (panel moderator)** – The PM Career Fork: IC vs. People Management",
+       "only": "screen"
+      },
+      {
+       "id": "talk-ttw26",
+       "t": "**Toronto Tech Week 2026 (host and speaker)** – [Setting the Stage: Infrastructure for the Next Wave of LLMs](https://luma.com/2hymiess), at Spotify Toronto",
+       "only": "screen"
+      },
+      {
        "id": "talk-gcn26",
        "t": "**Google Cloud Next 2026** – [The Journey to Agentic Applications at Spotify](https://www.googlecloudevents.com/next-vegas/session/3908786/the-journey-to-agentic-applications-at-spotify)",
        "only": null
+      },
+      {
+       "id": "talk-brainstation26",
+       "t": "**BrainStation Leaders in Product 2026 (panelist)** – [Building Products That Power Daily Life](https://brainstation.io/events/leadership/leaders-in-product-20260217)",
+       "only": "screen"
       },
       {
        "id": "talk-kubecon24",
@@ -340,9 +360,9 @@
        "only": null
       },
       {
-       "id": "talk-tpma26",
-       "t": "**TPMA 2026 (workshop)** – [Abductive Product Thinking: The Job AI Can't Take](https://www.tpma.ca/event/abductive-product-thinking-the-job-ai-cant-take)",
-       "only": null
+       "id": "talk-productto24",
+       "t": "**ProductTO 2024 (discussion facilitator)** – Product management for internal platforms",
+       "only": "screen"
       },
       {
        "id": "talk-ai-framework",
@@ -447,5 +467,5 @@
    "only": "screen"
   }
  ],
- "master_version": "2026-12-07b"
+ "master_version": "2026-12-07c"
 }

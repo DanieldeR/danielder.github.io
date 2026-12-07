@@ -85,9 +85,13 @@ Product lead for Spotify's backend compute (Kubernetes) platform and production 
 
 ### Talks
 
-- **Google Cloud Next 2026** – [The Journey to Agentic Applications at Spotify](https://www.googlecloudevents.com/next-vegas/session/3908786/the-journey-to-agentic-applications-at-spotify)
-- **KubeCon EU 2024** – [How Spotify Re-Created Our Entire Backend Without Skipping a Beat](https://www.youtube.com/watch?v=Iw5Tox2H87A)
 - **TPMA 2026 (workshop)** – [Abductive Product Thinking: The Job AI Can't Take](https://www.tpma.ca/event/abductive-product-thinking-the-job-ai-cant-take)
+- **Toronto Product Con 2026 (panel moderator)** – The PM Career Fork: IC vs. People Management
+- **Toronto Tech Week 2026 (host and speaker)** – [Setting the Stage: Infrastructure for the Next Wave of LLMs](https://luma.com/2hymiess), at Spotify Toronto
+- **Google Cloud Next 2026** – [The Journey to Agentic Applications at Spotify](https://www.googlecloudevents.com/next-vegas/session/3908786/the-journey-to-agentic-applications-at-spotify)
+- **BrainStation Leaders in Product 2026 (panelist)** – [Building Products That Power Daily Life](https://brainstation.io/events/leadership/leaders-in-product-20260217)
+- **KubeCon EU 2024** – [How Spotify Re-Created Our Entire Backend Without Skipping a Beat](https://www.youtube.com/watch?v=Iw5Tox2H87A)
+- **ProductTO 2024 (discussion facilitator)** – Product management for internal platforms
 - Created 'abductive product thinking', a framework for splitting product work between AI and people (AI handles inductive and deductive work; people own abductive judgment), taught as a keynote and hands-on workshop for the Toronto Product Management Association
 
 ### Teaching

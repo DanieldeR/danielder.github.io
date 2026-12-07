@@ -126,7 +126,9 @@ data = {
     "sections": [
         {"heading": "Talks & Teaching", "groups": [
             {"label": "Talks", "items": items([
-                ("talk-gcn26", "P"), ("talk-kubecon24", "P"), ("talk-tpma26", "P"), ("talk-ai-framework", "S")])},
+                ("talk-tpma26", "P"), ("talk-tpc26", "S"), ("talk-ttw26", "S"), ("talk-gcn26", "P"),
+                ("talk-brainstation26", "S"), ("talk-kubecon24", "P"), ("talk-productto24", "S"),
+                ("talk-ai-framework", "S")])},
             {"label": "Teaching", "items": items([
                 ("teach-brainstation", "P"),
                 ("teach-ut", "PO"), ("teach-ut-full", "S"),
