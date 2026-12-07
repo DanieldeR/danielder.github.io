@@ -22,8 +22,12 @@ export default async function middleware(request) {
   const target = MARKDOWN_FOR[url.pathname];
   if (!target) return;
 
-  const upstream = await fetch(new URL(target, url.origin));
-  if (!upstream.ok) return; // fall back to the HTML page
+  // Forward the cookie so protected preview deployments can fetch their own files.
+  const upstream = await fetch(new URL(target, url.origin), {
+    headers: { cookie: request.headers.get("cookie") || "" },
+  });
+  // Fall back to the HTML page if the markdown file isn't there (or a login page came back).
+  if (!upstream.ok || /text\/html/i.test(upstream.headers.get("content-type") || "")) return;
 
   return new Response(upstream.body, {
     status: 200,
