@@ -7,6 +7,9 @@ Everything is built from `resume.json`:
 - `/llms.txt`: everything about Dan: `llms_head.md`, `llms_overview.md`, the full resume (every entry),
   `llms_prose.md` (project write-ups, FAQ), the recommended books (`books.json`) and `llms_tail.md`
 - `/resume.md`: the full resume as a standalone markdown file
+- `/sitemap.xml`: each URL's `lastmod` changes only when that page's content changes
+  (hashes in `sitemap_state.json`), so crawlers know what to fetch again. Run the build after
+  editing `index.html` too, so its `lastmod` updates.
 
 `resume.json` is generated from the master resume (`jobpipe-input/resume-kit/master_resume.json`),
 which holds every approved fact. `from_master.py` decides which entries appear and where:

@@ -1,0 +1,22 @@
+{
+ "/": {
+  "lastmod": "2026-12-07T22:47:36Z",
+  "sha256": "95b9f1f80af49ff6e388a52fd7225d7bc188134f483f31b95c656a31138bad7b"
+ },
+ "/llms.txt": {
+  "lastmod": "2026-12-07T22:47:36Z",
+  "sha256": "f876c2c8849b3e563525db1db84a510c22b9dff87db03d1261f6c403bfcfbd08"
+ },
+ "/resume.md": {
+  "lastmod": "2026-12-07T22:47:36Z",
+  "sha256": "15b2e5d71b8d7048dab761a0925c545dd1f928469a1926acb3b63a8accd76766"
+ },
+ "/resume.pdf": {
+  "lastmod": "2026-12-07T22:47:36Z",
+  "sha256": "9c17131f6a10b315928df03d8a6f43823e905eb3cf5b52d4944b4e43980cc486"
+ },
+ "/resume/": {
+  "lastmod": "2026-12-07T22:47:36Z",
+  "sha256": "9c17131f6a10b315928df03d8a6f43823e905eb3cf5b52d4944b4e43980cc486"
+ }
+}

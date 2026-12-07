@@ -284,4 +284,32 @@ for name, text in [("resume/index.html", page), ("resume.md", resume_md), ("llms
         sys.exit(f"FAIL: {name} contains a dollar amount near: {text[max(0, hit.start()-60):hit.end()+20]!r}")
 if len(reader.pages) != 1:
     sys.exit(f"FAIL: the PDF is {len(reader.pages)} pages. Cut words from the one-page entries and rebuild.")
-print("OK: resume/index.html, resume.pdf (1 page), resume.md, llms.txt")
+# ---------------------------------------------------------------- sitemap.xml with real lastmod times
+# Crawlers (Google, Cloudflare AI Search) use lastmod to decide what to fetch again, so each URL's
+# lastmod changes only when that page's content changes. State: resume-src/sitemap_state.json.
+import hashlib, datetime
+SITEMAP_PAGES = [  # (url path, file whose content defines the page)
+    ("/", "index.html"),
+    ("/llms.txt", "llms.txt"),
+    ("/resume/", "resume/index.html"),
+    ("/resume.pdf", "resume/index.html"),  # the PDF is printed from the page; its bytes differ every build
+    ("/resume.md", "resume.md"),
+]
+state_path = os.path.join(HERE, "sitemap_state.json")
+try:
+    state = json.load(open(state_path, encoding="utf-8"))
+except FileNotFoundError:
+    state = {}
+now = datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
+entries = []
+for path, src in SITEMAP_PAGES:
+    digest = hashlib.sha256(open(os.path.join(ROOT, src), "rb").read().replace(b"\r\n", b"\n")).hexdigest()
+    if state.get(path, {}).get("sha256") != digest:
+        state[path] = {"sha256": digest, "lastmod": now}
+    entries.append(f"  <url>\n    <loc>{SITE}{path}</loc>\n    <lastmod>{state[path]['lastmod']}</lastmod>\n  </url>")
+json.dump(state, open(state_path, "w", encoding="utf-8", newline="\n"), indent=1, sort_keys=True)
+open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8", newline="\n").write(
+    '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+    + "\n".join(entries) + "\n</urlset>\n")
+
+print("OK: resume/index.html, resume.pdf (1 page), resume.md, llms.txt, sitemap.xml")
