@@ -166,7 +166,7 @@ page = f'''<!DOCTYPE html>
           {(chr(10) + "          ").join(contact)}
         </div>
       </div>
-      <a class="btn no-print" href="/resume.pdf" download>Download PDF</a>
+      <a class="btn no-print" href="/resume.pdf" download="Daniel-de-Repentigny-Resume.pdf">Download PDF</a>
     </header>
 
     <section>
