@@ -1,0 +1,9 @@
+## Overview
+
+Daniel (Dan) de Repentigny is a product leader who works on the infrastructure that other engineers build on. At Spotify he is a member of the Core Infrastructure senior leadership group and owns the self-serve compute platform for all of Spotify's backend, including real-time inference, serving 800M+ monthly active users. He co-leads the Core Infrastructure product area (9 teams, ~60 people) with a Senior Engineering Manager and manages a team of 3 PMs. The platform is used by 5,000+ internal developers.
+
+His career runs from hardware systems engineering (avionics for the CH-148 maritime helicopter at General Dynamics Mission Systems), to B2B SaaS product management (Motoinsight), to zero-to-one open-source cloud-native tooling (Cartographer at Pivotal/VMware), to running a large internal infrastructure platform at Spotify. Across these roles the recurring theme is turning complex technical systems into clear product strategy, and making explicit tradeoffs between cost, reliability and developer experience.
+
+He teaches product management at BrainStation, has previously taught at the University of Texas at Austin and the University of Toronto School of Continuing Studies, and speaks at industry events (Google Cloud Next, KubeCon, Toronto Product Con, Toronto Tech Week). He has written about software supply chain choreography, holds a BSc in Mathematics & Physics from the University of Ottawa, writes code in Go, Python, Flutter and R, and builds working software with AI coding agents.
+
+Keywords: platform product manager, infrastructure product manager, platform PM, infrastructure PM, group product manager, technical product manager, product leader, developer platform, internal developer platform, developer experience, AI infrastructure, GPU, Kubernetes, cloud-native, Spotify, Toronto, Canada.

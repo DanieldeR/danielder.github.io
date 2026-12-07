@@ -5,7 +5,8 @@ Writes:
   resume/index.html  the one-page resume as a web page, with a Download PDF button
   resume.pdf         that page printed by headless Chrome/Edge, so the page and the PDF match
   resume.md          the full resume (every web entry) as markdown
-  llms.txt           llms_head.md + the full resume + recommended books (books.json) + llms_tail.md
+  llms.txt           llms_head.md + llms_overview.md + the full resume + llms_prose.md (project
+                     write-ups, FAQ) + recommended books (books.json) + llms_tail.md
 Each entry in resume.json has "only": null (everywhere), "print" (one-page only) or "screen"
 (full resume only).
 Needs pypdf (pip install pypdf) and Chrome or Edge. Fails if the PDF is not exactly one page,
@@ -242,7 +243,10 @@ book_line = lambda b: f"- *{b['title']}* by {b['authors']}"
 books_md = (["## Books Dan recommends", "",
              f"These are the {len(books)} books Dan recommends, on product management, strategy and "
              "building products people want:", ""] + [book_line(b) for b in books] + [""])
-llms = "\n".join([head, "", "## Resume", "", contact_line, ""] + full_resume_md("###") + books_md + [tail, ""])
+overview = open(os.path.join(HERE, "llms_overview.md"), encoding="utf-8").read().rstrip("\n")
+prose = open(os.path.join(HERE, "llms_prose.md"), encoding="utf-8").read().rstrip("\n")
+llms = "\n".join([head, "", overview, "", "## Resume", "", contact_line, ""] + full_resume_md("###")
+                 + [prose, ""] + books_md + [tail, ""])
 llms = re.sub(r"\n{3,}", "\n\n", llms)
 open(os.path.join(ROOT, "llms.txt"), "w", encoding="utf-8", newline="\n").write(llms)
 
