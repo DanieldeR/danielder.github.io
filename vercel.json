@@ -43,6 +43,15 @@
           "value": "inline; filename=\"Daniel-de-Repentigny-Resume.pdf\""
         }
       ]
+    },
+    {
+      "source": "/(|resume/?)",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
     }
   ]
 }
