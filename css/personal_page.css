@@ -122,22 +122,6 @@ a:hover {
   text-decoration: underline;
 }
 
-.agent-note.binary {
-  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-  font-size: 11px;
-  line-height: 1.6;
-  max-width: 560px;
-  word-spacing: 2px;
-}
-
-.agent-note.binary a {
-  text-decoration: none;
-}
-
-.agent-note.binary a:hover {
-  text-decoration: underline;
-}
-
 #weChat-mobile-text {
   text-align: left;
   float: left;
