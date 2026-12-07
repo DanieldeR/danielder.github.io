@@ -104,6 +104,11 @@ Product lead for Spotify's backend compute (Kubernetes) platform and production 
 - Managed teaching assistants and gave students 1:1 career coaching and resume feedback
 - Active mentor in the Toronto product community
 
+### Writing
+
+- **VMware Tanzu Developer Center (2021)** – [Software Supply Chain Choreography](https://web.archive.org/web/20211004224254/https://tanzu.vmware.com/developer/guides/supply-chain-choreography/): why an event-driven choreographer beats an orchestrator for the path to production
+- **VMware Tanzu blog (October 2021, with James Ma)** – [Building Paths to Production with Cartographer](https://blogs.vmware.com/tanzu/building-paths-to-production-cartographer/): the open-source launch post for Cartographer
+
 ### Skills & Languages
 
 - Writes code in Go, Python, Flutter and R

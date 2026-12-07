@@ -414,6 +414,27 @@
    ]
   },
   {
+   "heading": "Writing",
+   "only": "screen",
+   "groups": [
+    {
+     "label": null,
+     "items": [
+      {
+       "id": "pub-choreography-guide",
+       "t": "**VMware Tanzu Developer Center (2021)** – [Software Supply Chain Choreography](https://web.archive.org/web/20211004224254/https://tanzu.vmware.com/developer/guides/supply-chain-choreography/): why an event-driven choreographer beats an orchestrator for the path to production",
+       "only": "screen"
+      },
+      {
+       "id": "pub-cartographer-blog",
+       "t": "**VMware Tanzu blog (October 2021, with James Ma)** – [Building Paths to Production with Cartographer](https://blogs.vmware.com/tanzu/building-paths-to-production-cartographer/): the open-source launch post for Cartographer",
+       "only": "screen"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "heading": "Skills & Languages",
    "only": "screen",
    "groups": [
@@ -467,5 +488,5 @@
    "only": "screen"
   }
  ],
- "master_version": "2026-12-07c"
+ "master_version": "2026-12-07d"
 }

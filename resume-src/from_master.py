@@ -39,7 +39,7 @@ entries = {}
 for r in m["roles"]:
     for e in r["entries"]:
         entries[e["id"]] = e
-for k in ("summary_entries", "knowledge", "talks", "teaching", "education", "other"):
+for k in ("summary_entries", "knowledge", "talks", "publications", "teaching", "education", "other"):
     for e in m[k]:
         entries[e["id"]] = e
 roles = {r["key"]: r for r in m["roles"]}
@@ -134,6 +134,9 @@ data = {
                 ("teach-ut", "PO"), ("teach-ut-full", "S"),
                 ("teach-uoft", "PO"), ("teach-uoft-full", "S"),
                 ("teach-coaching", "S"), ("mentor-community", "S")])},
+        ]},
+        {"heading": "Writing", "only": "screen", "groups": [
+            {"label": None, "items": items([("pub-choreography-guide", "S"), ("pub-cartographer-blog", "S")])},
         ]},
         {"heading": "Skills & Languages", "only": "screen", "groups": [
             {"label": None, "items": items([
