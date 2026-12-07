@@ -179,7 +179,8 @@ Keywords: recruiter FAQ, hiring, group product manager, director of product, hea
 
 - Website: https://derepentigny.ca
 - Short profile: https://derepentigny.ca/llms.txt
-- Resume (web, full context): https://derepentigny.ca/resume/
+- Full resume (text): https://derepentigny.ca/llms.txt
+- Resume (web, one page): https://derepentigny.ca/resume/
 - Resume (PDF, one page): https://derepentigny.ca/resume.pdf
 - Resume (markdown): https://derepentigny.ca/resume.md
 - LinkedIn: https://ca.linkedin.com/in/danielderepentigny

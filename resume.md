@@ -4,8 +4,7 @@ Group Product Manager, Core Infrastructure at Spotify
 
 Toronto, ON | derepentigny.daniel@gmail.com | [derepentigny.ca](https://derepentigny.ca) | [linkedin.com/in/danielderepentigny](https://ca.linkedin.com/in/danielderepentigny) | [github.com/DanieldeR](https://github.com/DanieldeR)
 
-One-page PDF: https://derepentigny.ca/resume.pdf  
-Web version: https://derepentigny.ca/resume/
+One-page resume: https://derepentigny.ca/resume/ (PDF: https://derepentigny.ca/resume.pdf)
 
 ## Summary
 
