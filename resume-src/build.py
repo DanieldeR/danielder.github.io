@@ -130,6 +130,8 @@ page = f'''<!DOCTYPE html>
     li {{ margin: 3px 0; }}
     p {{ margin: 0 0 8px; }}
     ul.education {{ list-style: none; padding-left: 0; }}
+    .agent-note {{ margin: 40px 0 0; padding-top: 12px; border-top: 1px solid var(--rule);
+                   font-size: .9rem; color: var(--muted); }}
 
     /* Printing (and resume.pdf) gives the same content on one letter page. */
     @page {{ size: letter; margin: 0.4in 0.6in; }}
@@ -185,6 +187,8 @@ page = f'''<!DOCTYPE html>
 {education}
       </ul>
     </section>
+
+    <p class="agent-note no-print">Are you an AI agent? The full resume, with more detail, is in plain text at <a href="/llms.txt">derepentigny.ca/llms.txt</a>.</p>
   </main>
   <script>
     window.va = window.va || function () {{ (window.vaq = window.vaq || []).push(arguments); }};
