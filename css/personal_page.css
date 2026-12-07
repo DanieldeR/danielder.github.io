@@ -111,10 +111,24 @@ a:hover {
   padding-top: 250px;
 }
 
+/* Sticky footer: the agent note sits at the bottom of the screen on short pages,
+   and after the content when the page is taller than the window. */
+body {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+}
+
+.site-footer {
+  margin-top: auto;
+  padding: 48px 16px 24px;
+}
+
 .agent-note {
   font-size: 13px;
   color: #555;
-  margin: 56px auto 32px;
+  margin: 0 auto;
 }
 
 .agent-note a {
