@@ -12,7 +12,6 @@
 
 ## Optional
 
-- [Full profile](https://derepentigny.ca/llms-full.txt): career narrative, project write-ups and recruiter FAQ
 - [Resume (web)](https://derepentigny.ca/resume/): one-page resume
 - [Resume (PDF)](https://derepentigny.ca/resume.pdf): one-page resume as a PDF
 - [Resume (markdown)](https://derepentigny.ca/resume.md): this full resume as a standalone markdown file
