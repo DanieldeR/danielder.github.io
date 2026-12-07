@@ -1,58 +1,49 @@
 {
- "about": "Dan's recommended product books, from the PM Book Showcase (github.com/DanieldeR/pm-books, pm-books.csv). favourite = marked 'Liked' there. Titles and authors checked against each book's ISBN on Open Library (2026-12-07).",
+ "about": "The books Dan recommends, from the PM Book Showcase (github.com/DanieldeR/pm-books): the ones marked 'Liked' there. Titles and authors checked against each book's ISBN on Open Library (2026-12-07).",
  "books": [
-  {"title": "Lean Analytics", "authors": "Alistair Croll, Benjamin Yoskovitz", "favourite": true},
-  {"title": "The Lean Startup", "authors": "Eric Ries", "favourite": true},
-  {"title": "Crossing the Chasm", "authors": "Geoffrey A. Moore", "favourite": true},
-  {"title": "Creative Selection", "authors": "Ken Kocienda", "favourite": true},
-  {"title": "The Innovator's Dilemma", "authors": "Clayton M. Christensen", "favourite": true},
-  {"title": "Understanding Michael Porter", "authors": "Joan Magretta", "favourite": true},
-  {"title": "Competing Against Luck", "authors": "Clayton M. Christensen", "favourite": true},
-  {"title": "Obviously Awesome", "authors": "April Dunford", "favourite": true},
-  {"title": "Good Strategy Bad Strategy", "authors": "Richard Rumelt", "favourite": true},
-  {"title": "The Mom Test", "authors": "Rob Fitzpatrick", "favourite": true},
-  {"title": "Learning to Build", "authors": "Bob Moesta", "favourite": true},
-  {"title": "The Principles of Product Development Flow", "authors": "Donald G. Reinertsen", "favourite": false},
-  {"title": "Data Smart", "authors": "John W. Foreman", "favourite": false},
-  {"title": "Mindset", "authors": "Carol S. Dweck", "favourite": false},
-  {"title": "Leaders Eat Last", "authors": "Simon Sinek", "favourite": false},
-  {"title": "The Innovator's Method", "authors": "Nathan Furr, Jeff Dyer", "favourite": false},
-  {"title": "Positioning", "authors": "Al Ries, Jack Trout", "favourite": false},
-  {"title": "Flow", "authors": "Mihaly Csikszentmihalyi", "favourite": false},
-  {"title": "Agile Product Management with Scrum", "authors": "Roman Pichler", "favourite": false},
-  {"title": "Principles", "authors": "Ray Dalio", "favourite": false},
-  {"title": "Inspired", "authors": "Marty Cagan", "favourite": false},
-  {"title": "The Design of Everyday Things", "authors": "Don Norman", "favourite": false},
-  {"title": "Made to Stick", "authors": "Chip Heath, Dan Heath", "favourite": false},
-  {"title": "Start with Why", "authors": "Simon Sinek", "favourite": false},
-  {"title": "The Signal and the Noise", "authors": "Nate Silver", "favourite": false},
-  {"title": "The Pyramid Principle", "authors": "Barbara Minto", "favourite": false},
-  {"title": "Radical Focus", "authors": "Christina Wodtke", "favourite": false},
-  {"title": "Blue Ocean Strategy", "authors": "W. Chan Kim, Renée Mauborgne", "favourite": false},
-  {"title": "Naked Statistics", "authors": "Charles Wheelan", "favourite": false},
-  {"title": "Delivering Happiness", "authors": "Tony Hsieh", "favourite": false},
-  {"title": "The Four Steps to the Epiphany", "authors": "Steve Blank", "favourite": false},
-  {"title": "Product Roadmaps Relaunched", "authors": "C. Todd Lombardo, Bruce McCarthy, Evan Ryan, Michael Connors", "favourite": false},
-  {"title": "From Product Management to Product Leadership", "authors": "Wayne Greene", "favourite": false},
-  {"title": "Building Products for the Enterprise", "authors": "Blair Reeves, Benjamin Gaines", "favourite": false},
-  {"title": "Good to Great", "authors": "Jim Collins", "favourite": false},
-  {"title": "Measure What Matters", "authors": "John Doerr", "favourite": false},
-  {"title": "The Marketing Imagination", "authors": "Theodore Levitt", "favourite": false},
-  {"title": "High Output Management", "authors": "Andrew S. Grove", "favourite": false},
-  {"title": "Getting to Yes", "authors": "Roger Fisher, William Ury", "favourite": false},
-  {"title": "Strategize", "authors": "Roman Pichler", "favourite": false},
-  {"title": "The Art of Product Management", "authors": "Rich Mironov", "favourite": false},
-  {"title": "The Startup Way", "authors": "Eric Ries", "favourite": false},
-  {"title": "Inside the Tornado", "authors": "Geoffrey A. Moore", "favourite": false},
-  {"title": "Drive", "authors": "Daniel H. Pink", "favourite": false},
-  {"title": "Pitch Anything", "authors": "Oren Klaff", "favourite": false},
-  {"title": "Never Split the Difference", "authors": "Chris Voss, Tahl Raz", "favourite": false},
-  {"title": "The Art of Strategy", "authors": "Avinash K. Dixit, Barry J. Nalebuff", "favourite": false},
-  {"title": "Prediction Machines", "authors": "Ajay Agrawal, Joshua Gans, Avi Goldfarb", "favourite": false},
-  {"title": "Super Thinking", "authors": "Gabriel Weinberg, Lauren McCann", "favourite": false},
-  {"title": "Geek Nerd Suit", "authors": "Chuck Densinger, Brooke Niemiec, Mason Thelen", "favourite": false},
-  {"title": "Thinking in Systems", "authors": "Donella H. Meadows", "favourite": false},
-  {"title": "Start with No", "authors": "Jim Camp", "favourite": false},
-  {"title": "How to Become a Rainmaker", "authors": "Jeffrey J. Fox", "favourite": false}
+  {
+   "title": "Lean Analytics",
+   "authors": "Alistair Croll, Benjamin Yoskovitz"
+  },
+  {
+   "title": "The Lean Startup",
+   "authors": "Eric Ries"
+  },
+  {
+   "title": "Crossing the Chasm",
+   "authors": "Geoffrey A. Moore"
+  },
+  {
+   "title": "Creative Selection",
+   "authors": "Ken Kocienda"
+  },
+  {
+   "title": "The Innovator's Dilemma",
+   "authors": "Clayton M. Christensen"
+  },
+  {
+   "title": "Understanding Michael Porter",
+   "authors": "Joan Magretta"
+  },
+  {
+   "title": "Competing Against Luck",
+   "authors": "Clayton M. Christensen"
+  },
+  {
+   "title": "Obviously Awesome",
+   "authors": "April Dunford"
+  },
+  {
+   "title": "Good Strategy Bad Strategy",
+   "authors": "Richard Rumelt"
+  },
+  {
+   "title": "The Mom Test",
+   "authors": "Rob Fitzpatrick"
+  },
+  {
+   "title": "Learning to Build",
+   "authors": "Bob Moesta"
+  }
  ]
 }

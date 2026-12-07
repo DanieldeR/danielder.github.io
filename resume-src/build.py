@@ -239,10 +239,9 @@ head = open(os.path.join(HERE, "llms_head.md"), encoding="utf-8").read().rstrip(
 tail = open(os.path.join(HERE, "llms_tail.md"), encoding="utf-8").read().rstrip("\n")
 books = json.load(open(os.path.join(HERE, "books.json"), encoding="utf-8"))["books"]
 book_line = lambda b: f"- *{b['title']}* by {b['authors']}"
-books_md = (["## Recommended books", "",
-             "Product, strategy and leadership books Dan recommends. His favourites come first.", "",
-             "### Favourites", ""] + [book_line(b) for b in books if b["favourite"]] +
-            ["", "### Also recommended", ""] + [book_line(b) for b in books if not b["favourite"]] + [""])
+books_md = (["## Books Dan recommends", "",
+             f"These are the {len(books)} books Dan recommends, on product management, strategy and "
+             "building products people want:", ""] + [book_line(b) for b in books] + [""])
 llms = "\n".join([head, "", "## Resume", "", contact_line, ""] + full_resume_md("###") + books_md + [tail, ""])
 llms = re.sub(r"\n{3,}", "\n\n", llms)
 open(os.path.join(ROOT, "llms.txt"), "w", encoding="utf-8", newline="\n").write(llms)
