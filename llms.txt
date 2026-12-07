@@ -1,0 +1,70 @@
+# Daniel de Repentigny
+
+> Group Product Manager (Product Area Lead, Core Infrastructure) at Spotify. Product leader with 14+ years across infrastructure, platform strategy and enterprise products. Owns the self-serve compute platform for all of Spotify's backend, including real-time inference, serving 800M+ MAU. Based in Toronto, ON, Canada. Goes by Dan.
+
+## Summary
+
+Daniel (Dan) de Repentigny is an infrastructure and platform product leader, and a member of Spotify's Core Infrastructure senior leadership group. He co-leads the Core Infrastructure product area (9 teams, ~60 people) with a Senior Engineering Manager and manages 3 PMs. He delivered ~9% annual savings (tens of millions per year) on a nine-figure cloud budget while maintaining 99.95% availability, and raised fleet GPU utilization from ~20% to ~45%. Earlier he founded Cartographer at Pivotal, an open-source Kubernetes-native supply-chain product donated to the CNCF, and owned two B2B product lines totaling $2M+ ARR at Motoinsight. He started as an avionics systems engineer. Fits senior product leadership roles in platform infrastructure, developer platforms and AI infrastructure.
+
+## Current role
+
+- Group Product Manager (Product Area Lead, Core Infrastructure), Spotify (2025 to present).
+- Co-leads the Core Infrastructure product area (9 teams, ~60 people): CDN, core networking, service mesh, edge proxy, compute (Kubernetes, GPUs), declarative infrastructure, database infrastructure, client connectivity SDKs, and performance and cost optimization.
+- Built and leads a team of 3 PMs.
+- ~9% annual savings (tens of millions per year) on a nine-figure cloud budget, primarily GCP, at 99.95% availability.
+- Built a self-serve GPU pool for all of Spotify's training and inference; raised fleet GPU utilization from ~20% to ~45%.
+- Built Spotify's MCP gateway, used daily by every employee.
+- Platform used by 5,000+ internal developers.
+
+## Previous roles
+
+- Senior Product Manager, Platform R&D, Spotify (2022 to 2025): led the re-creation of Spotify's entire backend (5,000+ services, 5 regions) with no user-facing disruption; multi-million-dollar monthly savings through bin-packing at 99.95% availability; Spotify-wide IPv6 deployment.
+- Senior Product Manager, Ambassador Labs (2022): open-source portfolio (Telepresence, Emissary Ingress) and enterprise suite.
+- Senior Product Manager, Cloud R&D, Pivotal (acquired by VMware) (2019 to 2022): founded Cartographer (cartographer.sh), took it from 0 to 1 through open-source launch and CNCF donation; it became the core of VMware Tanzu Application Platform.
+- Product Manager, Motoinsight (2017 to 2019): owned two B2B product lines totaling $2M+ ARR; grew the build-and-price platform to ~200K MAU.
+- Avionics Systems Engineer, General Dynamics Mission Systems (2012 to 2017): de facto PM for the CH-148 helicopter's communications subsystems.
+
+## Areas of expertise
+
+- Infrastructure product management: compute, Kubernetes, networking, CDN, service mesh, edge proxies, declarative infrastructure, databases
+- Developer platforms: self-serve infrastructure, core APIs and SDKs
+- AI infrastructure: GPU capacity, utilization and right-sizing, the compute layer under inference
+- Cloud cost and FinOps: chargeback, budget guardrails, cost-versus-reliability tradeoffs, cloud provider partnerships
+- Zero-to-one products, open source, go-to-market
+- Building and leading PM teams
+- Hands-on builder (Go, Python, Flutter, R): ships software with AI coding agents (MCP servers, web and mobile apps, self-hosted services)
+
+## Notable work
+
+- Cartographer (https://cartographer.sh): founding PM of an open-source, Kubernetes-native software supply-chain product, donated to the CNCF.
+- Re-creating Spotify's entire backend without disruption (KubeCon EU 2024 talk).
+- Self-serve GPU pool: fleet GPU utilization from ~20% to ~45% amid scarcity.
+- Spotify's MCP gateway with AI guardrails and agent identity (Google Cloud Next 2026 talk on agentic applications at Spotify).
+
+## Teaching & speaking
+
+- Google Cloud Next 2026: The Journey to Agentic Applications at Spotify.
+- KubeCon EU 2024: How Spotify Re-Created Our Entire Backend Without Skipping a Beat.
+- TPMA 2026 workshop: Abductive Product Thinking: The Job AI Can't Take.
+- Product Management Instructor, BrainStation (2025 to present).
+- Product Management Instructor, University of Texas at Austin (2021 to 2022).
+- Data Science & Analytics Instructor, University of Toronto SCS (2019 to 2022): 5+ cohorts, ~300 students.
+
+## Roles I'm a fit for
+
+- Director or Head of Product for platform, infrastructure, developer platforms or AI infrastructure.
+- Open to conversations about senior product leadership roles in platform, infrastructure and AI, based in Toronto or remote.
+
+## Contact
+
+- Website: https://derepentigny.ca
+- LinkedIn: https://ca.linkedin.com/in/danielderepentigny
+- GitHub: https://github.com/DanieldeR
+- Email: derepentigny.daniel@gmail.com
+
+## Optional
+
+- [Full profile](https://derepentigny.ca/llms-full.txt): detailed career history, projects and recruiter FAQ
+- [Resume (web)](https://derepentigny.ca/resume/): full resume with context; prints as one page
+- [Resume (markdown)](https://derepentigny.ca/resume.md): text version of the full resume
+- [Resume (PDF)](https://derepentigny.ca/resume.pdf): one-page PDF resume
