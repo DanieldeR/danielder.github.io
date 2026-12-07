@@ -1,0 +1,492 @@
+{
+ "name": "Daniel de Repentigny",
+ "headline": "Group Product Manager, Core Infrastructure at Spotify",
+ "location": "Toronto, ON",
+ "email": "derepentigny.daniel@gmail.com",
+ "links": [
+  {
+   "label": "derepentigny.ca",
+   "url": "https://derepentigny.ca"
+  },
+  {
+   "label": "linkedin.com/in/danielderepentigny",
+   "url": "https://ca.linkedin.com/in/danielderepentigny"
+  },
+  {
+   "label": "github.com/DanieldeR",
+   "url": "https://github.com/DanieldeR",
+   "only": "screen"
+  }
+ ],
+ "summary": [
+  {
+   "id": "sum-base+sum-years",
+   "t": "Product leader with 14+ years across infrastructure, platform strategy and enterprise products. Member of Spotify's Core Infrastructure senior leadership group; owns the self-serve compute platform for all of Spotify's backend (including real-time inference), serving 800M+ MAU: delivered ~9% annual savings (tens of millions per year) on a nine-figure cloud budget and raised fleet GPU utilization from ~20% to ~45%. Former owner of two B2B product lines ($2M+ ARR); founded Cartographer at Pivotal.",
+   "only": null
+  },
+  {
+   "id": "sum-zero-to-scale",
+   "t": "Track record taking infrastructure products from zero to scale, defining the policies that govern how workloads are scheduled, prioritized and allocated, and making clear trade-offs between reliability and cost.",
+   "only": "screen"
+  },
+  {
+   "id": "sum-pm-teams",
+   "t": "Builds and mentors PM teams in fast-moving, ambiguous environments.",
+   "only": "screen"
+  }
+ ],
+ "experience": [
+  {
+   "title": "Group Product Manager (Product Area Lead, Core Infrastructure)",
+   "org": "Spotify",
+   "dates": "2025 – Present",
+   "bullets": [
+    {
+     "id": "gpm-colead",
+     "t": "Co-lead Spotify's Core Infrastructure product area (9 teams, ~60 people) with a Senior Engineering Manager, accountable for strategy and cost-versus-reliability trade-offs across compute, GPUs, networking, CDN and storage; manage 3 PMs",
+     "only": null
+    },
+    {
+     "id": "gpm-savings",
+     "t": "Delivered ~9% annual savings (tens of millions per year) on a nine-figure cloud budget, primarily GCP, while maintaining 99.95% availability",
+     "only": null
+    },
+    {
+     "id": "gpm-gpu",
+     "t": "Built a self-serve, dedicated GPU compute offering, mandatory across Spotify, with automated right-sizing that repacks over-provisioned workloads; raised fleet GPU utilization from ~20% to ~45% amid scarcity",
+     "only": "print"
+    },
+    {
+     "id": "gpm-gpu-scale",
+     "t": "Built a self-serve GPU pool that centralizes all of Spotify's GPU capacity, so every training and inference workload runs through it; automated right-sizing repacks over-provisioned workloads, raising fleet GPU utilization from ~20% to ~45% amid scarcity",
+     "only": "screen"
+    },
+    {
+     "id": "gpm-mcp",
+     "t": "Built Spotify's MCP gateway, used daily by every employee, with AI guardrails and agent identity on gRPC",
+     "only": "print"
+    },
+    {
+     "id": "gpm-mcp-scale",
+     "t": "Built Spotify's MCP gateway, serving 100+ tools and millions of calls a month to every employee, with AI guardrails and agent identity on gRPC",
+     "only": "screen"
+    },
+    {
+     "id": "gpm-cpu-bcp",
+     "t": "Led CPU business-continuity planning for a no-growth capacity scenario: ranked every service by business importance (RPS, call-chain position, pod utilization) and re-engineered Spotify to fail closed, so undeploying lower-priority services has minimal user impact",
+     "only": "print"
+    },
+    {
+     "id": "gpm-cpu-bcp-scale",
+     "t": "Led CPU business-continuity planning for a no-growth capacity scenario: ranked ~5,000 services by business importance (RPS, call-chain position, pod utilization) and re-engineered Spotify to fail closed, so it can shed 30% of compute with minimal user impact",
+     "only": "screen"
+    },
+    {
+     "id": "gpm-team",
+     "t": "Built and lead a team of 3 PMs (2 Senior PMs and 1 PM), hiring 2 of them; each owns a large part of Spotify's compute, networking and traffic platform",
+     "only": "screen"
+    },
+    {
+     "id": "gpm-vision-2028",
+     "t": "Wrote Vision 2028 for Spotify's core infrastructure, setting its AI and cost strategies",
+     "only": "screen"
+    },
+    {
+     "id": "gpm-5000-devs",
+     "t": "Own the vision and multi-year roadmap for Spotify's core backend platform (compute, scheduling, networking, storage, traffic and declarative infrastructure), used by 5,000+ internal developers",
+     "only": "screen"
+    },
+    {
+     "id": "gpm-inference-compute",
+     "t": "Own the GPU compute layer that runs all of Spotify's inference (recommendations, vector search and generative AI features); partner with the ML platform team, which runs the serving layer on top, to keep it efficient",
+     "only": "screen"
+    },
+    {
+     "id": "gpm-chargeback",
+     "t": "Run the chargeback model for Spotify's compute: define how platform costs are broken out and allocated to teams, with each business unit's spend recorded against its budget guardrail",
+     "only": "screen"
+    },
+    {
+     "id": "gpm-guardrails",
+     "t": "Built Spotify-wide cost levers: passed platform efficiency gains through to every business unit by lowering all budget guardrails at once, and enabled deciding which services run at all under capacity constraints",
+     "only": "screen"
+    },
+    {
+     "id": "gpm-google-sig",
+     "t": "As Spotify's Google SIG sponsor, own the ongoing relationship with Google Cloud: design partner on GKE autoscaling (HPA), Network Connectivity Center and IPv6; review reservation and committed-use-discount coverage and cost; and engage early on emerging technology such as MCP",
+     "only": "screen"
+    },
+    {
+     "id": "gpm-finance",
+     "t": "Partner with Finance on capacity forecasting and cost analytics that inform infrastructure investment decisions",
+     "only": "screen"
+    },
+    {
+     "id": "gpm-crm",
+     "t": "Introduced a CRM for the area's internal customers, shifting a lean PM team from reactive to proactive customer engagement",
+     "only": "screen"
+    },
+    {
+     "id": "gpm-platform-maturity",
+     "t": "Benchmark the platform against the CNCF Platform Engineering Maturity Model to steer investment in developer-facing infrastructure",
+     "only": "screen"
+    },
+    {
+     "id": "gpm-llm-evals",
+     "t": "Introducing LLM evaluations for early, exploratory LLM-based infrastructure management in the product area",
+     "only": "screen"
+    }
+   ],
+   "context": "Own product for Spotify's core infrastructure across 9 teams: CDN, core networking (VPCs, cross-cloud, VPN), service mesh (xDS), Envoy-based edge proxy, compute (Kubernetes/GKE, GCE, edge), declarative infrastructure (Config Connector), database infrastructure (Bigtable, BigQuery), client connectivity SDKs, and performance and cost optimization."
+  },
+  {
+   "title": "Senior Product Manager, Platform R&D",
+   "org": "Spotify",
+   "dates": "2022 – 2025",
+   "bullets": [
+    {
+     "id": "spm-migration",
+     "t": "Led the migration of Spotify's entire backend onto a new platform with no user-facing disruption",
+     "only": "print"
+    },
+    {
+     "id": "spm-migration-why",
+     "t": "Led the re-creation of Spotify's entire backend (5,000+ services across 5 regions) on Dataplane V2 in 6+ months, splitting a flat, single-VPC network into regional VPCs and clearing the path to single-stack IPv6 before IP addresses ran out; mitigated the company's top-ranked risk with no user-facing disruption",
+     "only": "screen"
+    },
+    {
+     "id": "spm-binpack",
+     "t": "Delivered multi-million-dollar monthly savings through bin-packing at 99.95% availability; defined quota policies for multi-tenant workloads",
+     "only": null
+    },
+    {
+     "id": "spm-ipv6",
+     "t": "Drove Spotify-wide IPv6 deployment, coordinating infrastructure, product and security stakeholders",
+     "only": null
+    },
+    {
+     "id": "spm-envoy-sponsor",
+     "t": "Sponsored Spotify's contribution to the Envoy proxy (CNCF) open-source project",
+     "only": "screen"
+    },
+    {
+     "id": "spm-multicloud-discreet",
+     "t": "Led a multi-cloud optionality study on moving Spotify's backend from GCP to AWS, strengthening Spotify's position in cloud contract negotiations",
+     "only": "screen"
+    }
+   ],
+   "context": "Product lead for Spotify's backend compute (Kubernetes) platform and production networking."
+  },
+  {
+   "title": "Senior Product Manager",
+   "org": "Ambassador Labs",
+   "dates": "Jan 2022 – Jul 2022",
+   "bullets": [
+    {
+     "id": "amb-oss",
+     "t": "Led product for the open-source portfolio (Telepresence, Emissary Ingress) and enterprise suite (Ambassador Cloud, Edge Stack)",
+     "only": "screen"
+    },
+    {
+     "id": "amb-shapeup",
+     "t": "Ran discovery, prioritization and Shape Up design of enterprise features for Ambassador Cloud",
+     "only": "screen"
+    }
+   ],
+   "only": "screen"
+  },
+  {
+   "title": "Senior Product Manager, Cloud R&D",
+   "org": "Pivotal (acquired by VMware)",
+   "dates": "2019 – 2022",
+   "bullets": [
+    {
+     "id": "piv-cartographer",
+     "t": "Founded Cartographer ([cartographer.sh](https://cartographer.sh)), a Kubernetes-native supply-chain product, and took it from 0 to 1 through open-source launch and CNCF donation; it became the core of VMware Tanzu Application Platform",
+     "only": null
+    },
+    {
+     "id": "piv-partners",
+     "t": "Brought 5+ early enterprise customers into the partner program; aligned engineering, product, the open-source office and legal without formal authority",
+     "only": "print"
+    },
+    {
+     "id": "piv-design-partners",
+     "t": "Sourced and ran a customer advisory group of 5+ enterprise design partners who used Cartographer in pre-release and shaped the roadmap; all were in line to buy VMware Tanzu Application Platform",
+     "only": "screen"
+    },
+    {
+     "id": "piv-team",
+     "t": "Built Cartographer's balanced team (engineering, product and design) from scratch",
+     "only": "screen"
+    },
+    {
+     "id": "piv-gtm",
+     "t": "Owned Cartographer's vision, roadmap and positioning, and led its open-source go-to-market, from open-sourcing through public launch",
+     "only": "screen"
+    },
+    {
+     "id": "piv-research",
+     "t": "Led market and competitive research, customer interviews, and usability and validation sessions for Cartographer",
+     "only": "screen"
+    },
+    {
+     "id": "piv-orchestrator",
+     "t": "Positioned Cartographer as the orchestration backbone of VMware Tanzu Application Platform, the Kubernetes-native successor to Cloud Foundry's 'cf push' experience, with other teams' components plugging into it",
+     "only": "screen"
+    }
+   ]
+  },
+  {
+   "title": "Product Manager",
+   "org": "Motoinsight",
+   "dates": "2017 – 2019",
+   "bullets": [
+    {
+     "id": "moto-pnl",
+     "t": "Owned two B2B product lines totaling $2M+ ARR: a white-label build-and-price platform sold to multiple automotive customers, and Payment Insights, used by Canada's major banks; contributed to revenue targets",
+     "only": null
+    },
+    {
+     "id": "moto-gtm",
+     "t": "Led go-to-market for the productized build-and-price solutions sold to major Canadian OEMs, growing the platform to ~200K MAU",
+     "only": null
+    },
+    {
+     "id": "moto-bp-build",
+     "t": "Built the build-and-price product from scratch (data model, API and payment calculation), then productized it and resold it to additional providers; the API covered ~90% of vehicle order guides",
+     "only": "screen"
+    },
+    {
+     "id": "moto-payment-insights",
+     "t": "Owned Payment Insights, a platform used by Canada's major banks; onboarded and trained ~140 bank users in one quarter",
+     "only": "screen"
+    },
+    {
+     "id": "moto-client-dashboards",
+     "t": "Built usage dashboards for three bank clients (Desjardins, BMO, Scotiabank) and reviewed them with each client",
+     "only": "screen"
+    },
+    {
+     "id": "moto-tableau",
+     "t": "Introduced Tableau and its backend data infrastructure across all business units, enabling self-serve analytics and metric definition",
+     "only": "screen"
+    },
+    {
+     "id": "moto-stability",
+     "t": "Paused feature work on Payment Insights to stabilize the platform, adding test coverage and cutting production incidents",
+     "only": "screen"
+    },
+    {
+     "id": "moto-okrs",
+     "t": "Set product vision, strategy, roadmap and success metrics (OKRs and KPIs) for each product in the portfolio; ran prioritization and Scrum",
+     "only": "screen"
+    },
+    {
+     "id": "moto-iso",
+     "t": "Co-authored the company's ISO policies, including the business continuity plan, and created ISO training materials",
+     "only": "screen"
+    }
+   ]
+  },
+  {
+   "title": "Avionics Systems Engineer",
+   "org": "General Dynamics Mission Systems",
+   "dates": "2012 – 2017",
+   "bullets": [
+    {
+     "id": "gd-pm",
+     "t": "Operated as de facto PM for the CH-148 helicopter's communications subsystems: requirements, design trade-offs and stakeholders across engineering, government and customer",
+     "only": null
+    },
+    {
+     "id": "gd-sme",
+     "t": "Subject matter expert for communications integration, meeting military specification and government airworthiness requirements",
+     "only": "screen"
+    },
+    {
+     "id": "gd-problem-reports",
+     "t": "Identified and resolved 500+ problem reports, working with multiple engineering groups on integration issues",
+     "only": "screen"
+    },
+    {
+     "id": "gd-docs",
+     "t": "Owned ~30 system design and development documents",
+     "only": "screen"
+    },
+    {
+     "id": "gd-lead",
+     "t": "Led junior engineers and co-op students, setting goals and giving feedback; led a small team publishing documents integral to aircraft delivery",
+     "only": "screen"
+    }
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "heading": "Talks & Teaching",
+   "groups": [
+    {
+     "label": "Talks",
+     "items": [
+      {
+       "id": "talk-tpma26",
+       "t": "**TPMA 2026 (workshop)** – [Abductive Product Thinking: The Job AI Can't Take](https://www.tpma.ca/event/abductive-product-thinking-the-job-ai-cant-take)",
+       "only": null
+      },
+      {
+       "id": "talk-tpc26",
+       "t": "**Toronto Product Con 2026 (panel moderator)** – The PM Career Fork: IC vs. People Management",
+       "only": "screen"
+      },
+      {
+       "id": "talk-ttw26",
+       "t": "**Toronto Tech Week 2026 (host and speaker)** – [Setting the Stage: Infrastructure for the Next Wave of LLMs](https://luma.com/2hymiess), at Spotify Toronto",
+       "only": "screen"
+      },
+      {
+       "id": "talk-gcn26",
+       "t": "**Google Cloud Next 2026** – [The Journey to Agentic Applications at Spotify](https://www.googlecloudevents.com/next-vegas/session/3908786/the-journey-to-agentic-applications-at-spotify)",
+       "only": null
+      },
+      {
+       "id": "talk-brainstation26",
+       "t": "**BrainStation Leaders in Product 2026 (panelist)** – [Building Products That Power Daily Life](https://brainstation.io/events/leadership/leaders-in-product-20260217)",
+       "only": "screen"
+      },
+      {
+       "id": "talk-kubecon24",
+       "t": "**KubeCon EU 2024** – [How Spotify Re-Created Our Entire Backend Without Skipping a Beat](https://www.youtube.com/watch?v=Iw5Tox2H87A)",
+       "only": null
+      },
+      {
+       "id": "talk-productto24",
+       "t": "**ProductTO 2024 (discussion facilitator)** – Product management for internal platforms",
+       "only": "screen"
+      },
+      {
+       "id": "talk-ai-framework",
+       "t": "Created 'abductive product thinking', a framework for splitting product work between AI and people (AI handles inductive and deductive work; people own abductive judgment), taught as a keynote and hands-on workshop for the Toronto Product Management Association",
+       "only": "screen"
+      }
+     ]
+    },
+    {
+     "label": "Teaching",
+     "items": [
+      {
+       "id": "teach-brainstation",
+       "t": "**BrainStation** – Product Management Instructor (2025 – present)",
+       "only": null
+      },
+      {
+       "id": "teach-ut",
+       "t": "**University of Texas at Austin** – Product Management Instructor (2021 – 2022)",
+       "only": "print"
+      },
+      {
+       "id": "teach-ut-full",
+       "t": "**University of Texas at Austin** – Product Management Instructor (2021 – 2022): taught a 15-student product management cohort",
+       "only": "screen"
+      },
+      {
+       "id": "teach-uoft",
+       "t": "**University of Toronto SCS** – Data Science & Analytics Instructor (2019 – 2022)",
+       "only": "print"
+      },
+      {
+       "id": "teach-uoft-full",
+       "t": "**University of Toronto SCS** – Data Science & Analytics Instructor (2019 – 2022): taught 5+ cohorts (~300 students) of the 24-week Data Analytics Boot Camp, covering Python, SQL and databases, JavaScript and D3, R, Tableau, and machine learning",
+       "only": "screen"
+      },
+      {
+       "id": "teach-coaching",
+       "t": "Managed teaching assistants and gave students 1:1 career coaching and resume feedback",
+       "only": "screen"
+      },
+      {
+       "id": "mentor-community",
+       "t": "Active mentor in the Toronto product community",
+       "only": "screen"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Writing",
+   "only": "screen",
+   "groups": [
+    {
+     "label": null,
+     "items": [
+      {
+       "id": "pub-choreography-guide",
+       "t": "**VMware Tanzu Developer Center (2021)** – [Software Supply Chain Choreography](https://web.archive.org/web/20211004224254/https://tanzu.vmware.com/developer/guides/supply-chain-choreography/): why an event-driven choreographer beats an orchestrator for the path to production",
+       "only": "screen"
+      },
+      {
+       "id": "pub-cartographer-blog",
+       "t": "**VMware Tanzu blog (October 2021, with James Ma)** – [Building Paths to Production with Cartographer](https://blogs.vmware.com/tanzu/building-paths-to-production-cartographer/): the open-source launch post for Cartographer",
+       "only": "screen"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Skills & Languages",
+   "only": "screen",
+   "groups": [
+    {
+     "label": null,
+     "items": [
+      {
+       "id": "other-code",
+       "t": "Writes code in Go, Python, Flutter and R",
+       "only": "screen"
+      },
+      {
+       "id": "other-ai-builds",
+       "t": "Builds with AI coding agents: MCP servers connecting Claude to personal data, a Flutter mobile app, self-hosted services and an AI-scored job-search pipeline",
+       "only": "screen"
+      },
+      {
+       "id": "other-languages",
+       "t": "Languages: French (bilingual), Mandarin (professional working proficiency)",
+       "only": "screen"
+      },
+      {
+       "id": "other-projects",
+       "t": "Side projects: Ironman race recommender (scraped ~5M race results); D3.js visualization of US flight delays since 1985",
+       "only": "screen"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "education": [
+  {
+   "id": "edu-core",
+   "t": "BSc, Mathematics & Physics, University of Ottawa (2007 – 2011) · Product Management, BrainStation (2017)",
+   "only": null
+  },
+  {
+   "id": "edu-cspo",
+   "t": "Certified Scrum Product Owner (Scrum Alliance, 2016)",
+   "only": "screen"
+  },
+  {
+   "id": "edu-udacity",
+   "t": "Data Analyst Nanodegree (Udacity, 2016)",
+   "only": "screen"
+  },
+  {
+   "id": "edu-ux",
+   "t": "Foundations of UX Design (RED Academy, 2017)",
+   "only": "screen"
+  }
+ ],
+ "master_version": "2026-12-07d"
+}

@@ -1,0 +1,49 @@
+{
+ "about": "The books Dan recommends, from the PM Book Showcase (github.com/DanieldeR/pm-books): the ones marked 'Liked' there. Titles and authors checked against each book's ISBN on Open Library (2026-12-07).",
+ "books": [
+  {
+   "title": "Lean Analytics",
+   "authors": "Alistair Croll, Benjamin Yoskovitz"
+  },
+  {
+   "title": "The Lean Startup",
+   "authors": "Eric Ries"
+  },
+  {
+   "title": "Crossing the Chasm",
+   "authors": "Geoffrey A. Moore"
+  },
+  {
+   "title": "Creative Selection",
+   "authors": "Ken Kocienda"
+  },
+  {
+   "title": "The Innovator's Dilemma",
+   "authors": "Clayton M. Christensen"
+  },
+  {
+   "title": "Understanding Michael Porter",
+   "authors": "Joan Magretta"
+  },
+  {
+   "title": "Competing Against Luck",
+   "authors": "Clayton M. Christensen"
+  },
+  {
+   "title": "Obviously Awesome",
+   "authors": "April Dunford"
+  },
+  {
+   "title": "Good Strategy Bad Strategy",
+   "authors": "Richard Rumelt"
+  },
+  {
+   "title": "The Mom Test",
+   "authors": "Rob Fitzpatrick"
+  },
+  {
+   "title": "Learning to Build",
+   "authors": "Bob Moesta"
+  }
+ ]
+}
