@@ -111,6 +111,17 @@ a:hover {
   padding-top: 250px;
 }
 
+.agent-note {
+  font-size: 13px;
+  color: #555;
+  margin: 56px auto 32px;
+}
+
+.agent-note a {
+  color: #555;
+  text-decoration: underline;
+}
+
 #weChat-mobile-text {
   text-align: left;
   float: left;
