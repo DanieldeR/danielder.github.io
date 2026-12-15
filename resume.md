@@ -8,7 +8,7 @@ One-page resume: https://derepentigny.ca/resume/ (PDF: https://derepentigny.ca/r
 
 ## Summary
 
-Product leader with 14+ years across infrastructure, platform strategy and enterprise products. Member of Spotify's Core Infrastructure senior leadership group; owns the self-serve compute platform for all of Spotify's backend (including real-time inference), serving 800M+ MAU: delivered ~9% annual savings and raised fleet GPU utilization. Former owner of two B2B product lines ($2M+ ARR); founded Cartographer at Pivotal.
+Product leader with 10 years in product management across infrastructure, platform strategy and enterprise products. Member of Spotify's Core Infrastructure senior leadership group; owns the self-serve compute platform for all of Spotify's backend (including real-time inference), serving 800M+ MAU: delivered ~9% annual savings and raised fleet GPU utilization. Former owner of two B2B product lines ($2M+ ARR); founded Cartographer at Pivotal.
 
 Track record taking infrastructure products from zero to scale, defining the policies that govern how workloads are scheduled, prioritized and allocated, and making clear trade-offs between reliability and cost.
 
