@@ -21,7 +21,7 @@
  "summary": [
   {
    "id": "sum-base+sum-years",
-   "t": "Product leader with 14+ years across infrastructure, platform strategy and enterprise products. Member of Spotify's Core Infrastructure senior leadership group; owns the self-serve compute platform for all of Spotify's backend (including real-time inference), serving 800M+ MAU: delivered ~9% annual savings (tens of millions per year) and raised fleet GPU utilization. Former owner of two B2B product lines ($2M+ ARR); founded Cartographer at Pivotal.",
+   "t": "Product leader with 14+ years across infrastructure, platform strategy and enterprise products. Member of Spotify's Core Infrastructure senior leadership group; owns the self-serve compute platform for all of Spotify's backend (including real-time inference), serving 800M+ MAU: delivered ~9% annual savings and raised fleet GPU utilization. Former owner of two B2B product lines ($2M+ ARR); founded Cartographer at Pivotal.",
    "only": null
   },
   {
@@ -48,7 +48,7 @@
     },
     {
      "id": "gpm-savings",
-     "t": "Delivered ~9% annual savings (tens of millions per year) on cloud infrastructure, primarily GCP, while maintaining 99.95% availability",
+     "t": "Delivered ~9% annual savings on cloud infrastructure, primarily GCP, while maintaining 99.95% availability",
      "only": null
     },
     {
@@ -156,7 +156,7 @@
     },
     {
      "id": "spm-binpack",
-     "t": "Delivered multi-million-dollar monthly savings through bin-packing at 99.95% availability; defined quota policies for multi-tenant workloads",
+     "t": "Delivered significant monthly savings through bin-packing at 99.95% availability; defined quota policies for multi-tenant workloads",
      "only": null
     },
     {

@@ -30,7 +30,7 @@ Problem: cloud cost reductions cannot come at the expense of reliability.
 
 Dan's role: owns cost-versus-reliability tradeoffs for the platform, the chargeback model and the business units' budget guardrails.
 
-Outcome: ~9% annual savings (tens of millions per year) at 99.95% availability.
+Outcome: ~9% annual savings at 99.95% availability.
 
 ## Frequently asked questions
 
@@ -56,7 +56,7 @@ Yes. He was the founding PM of Cartographer at Pivotal/VMware, and built Motoins
 Yes. Cartographer is open source and was donated to the CNCF; he led product for Ambassador Labs' open-source portfolio; and he sponsored Spotify's contribution to the Envoy proxy.
 
 ### Has Dan delivered measurable cost savings?
-Yes. ~9% annual savings (tens of millions per year) at 99.95% availability, and earlier multi-million-dollar monthly savings through bin-packing.
+Yes. ~9% annual savings at 99.95% availability, and earlier significant monthly savings through bin-packing.
 
 ### Does Dan speak or write publicly?
 Yes. Talks include Google Cloud Next 2026, KubeCon EU 2024, a TPMA workshop on abductive product thinking, and moderating a panel at Toronto Product Con 2026. He wrote the Tanzu Developer Center guide "Software Supply Chain Choreography" and co-wrote Cartographer's launch post. The full lists are in the Talks and Writing sections above.
