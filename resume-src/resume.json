@@ -21,7 +21,7 @@
  "summary": [
   {
    "id": "sum-base+sum-years",
-   "t": "Product leader with 14+ years across infrastructure, platform strategy and enterprise products. Member of Spotify's Core Infrastructure senior leadership group; owns the self-serve compute platform for all of Spotify's backend (including real-time inference), serving 800M+ MAU: delivered ~9% annual savings (tens of millions per year) on a nine-figure cloud budget and raised fleet GPU utilization from ~20% to ~45%. Former owner of two B2B product lines ($2M+ ARR); founded Cartographer at Pivotal.",
+   "t": "Product leader with 14+ years across infrastructure, platform strategy and enterprise products. Member of Spotify's Core Infrastructure senior leadership group; owns the self-serve compute platform for all of Spotify's backend (including real-time inference), serving 800M+ MAU: delivered ~9% annual savings (tens of millions per year) and raised fleet GPU utilization. Former owner of two B2B product lines ($2M+ ARR); founded Cartographer at Pivotal.",
    "only": null
   },
   {
@@ -48,17 +48,17 @@
     },
     {
      "id": "gpm-savings",
-     "t": "Delivered ~9% annual savings (tens of millions per year) on a nine-figure cloud budget, primarily GCP, while maintaining 99.95% availability",
+     "t": "Delivered ~9% annual savings (tens of millions per year) on cloud infrastructure, primarily GCP, while maintaining 99.95% availability",
      "only": null
     },
     {
      "id": "gpm-gpu",
-     "t": "Built a self-serve, dedicated GPU compute offering, mandatory across Spotify, with automated right-sizing that repacks over-provisioned workloads; raised fleet GPU utilization from ~20% to ~45% amid scarcity",
+     "t": "Built a self-serve, dedicated GPU compute offering, mandatory across Spotify, with automated right-sizing that repacks over-provisioned workloads; raised fleet GPU utilization amid scarcity",
      "only": "print"
     },
     {
      "id": "gpm-gpu-scale",
-     "t": "Built a self-serve GPU pool that centralizes all of Spotify's GPU capacity, so every training and inference workload runs through it; automated right-sizing repacks over-provisioned workloads, raising fleet GPU utilization from ~20% to ~45% amid scarcity",
+     "t": "Built a self-serve GPU pool that centralizes all of Spotify's GPU capacity, so every training and inference workload runs through it; automated right-sizing repacks over-provisioned workloads, raising fleet GPU utilization amid scarcity",
      "only": "screen"
     },
     {
