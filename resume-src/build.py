@@ -3,13 +3,14 @@
 Usage: python resume-src/build.py
 Writes:
   resume/index.html  the one-page resume as a web page, with a Download PDF button
-  resume.pdf         that page printed by headless Chrome/Edge, so the page and the PDF match
+  resume.pdf         the job pipeline's resume for a generic role (pdf_resume.json, written by
+                     generate_pdf.py), rendered by render_resume.py at the largest size that fits
   resume.md          the full resume (every web entry) as markdown
   llms.txt           llms_head.md + llms_overview.md + the full resume + llms_prose.md (project
                      write-ups, FAQ) + recommended books (books.json) + llms_tail.md
 Each entry in resume.json has "only": null (everywhere), "print" (one-page only) or "screen"
 (full resume only).
-Needs pypdf (pip install pypdf) and Chrome or Edge. Fails if the PDF is not exactly one page,
+Needs pypdf and reportlab (pip install pypdf reportlab). Fails if the PDF is not exactly one page,
 or if any output contains a dollar amount other than ALLOWED_AMOUNTS.
 """
 import html, json, os, re, shutil, subprocess, sys, tempfile
@@ -253,27 +254,20 @@ llms = "\n".join([head, "", overview, "", "## Resume", "", contact_line, ""] + f
 llms = re.sub(r"\n{3,}", "\n\n", llms)
 open(os.path.join(ROOT, "llms.txt"), "w", encoding="utf-8", newline="\n").write(llms)
 
-# ---------------------------------------------------------------- PDF via headless Chrome/Edge
-candidates = [shutil.which("chrome"), shutil.which("google-chrome"), shutil.which("chromium"),
-              r"C:\Program Files\Google\Chrome\Application\chrome.exe",
-              r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe",
-              "/opt/pw-browsers/chromium"]
-browser = next((c for c in candidates if c and os.path.exists(c)), None)
-if not browser:
-    sys.exit("No Chrome/Edge found: cannot print resume.pdf")
-
-# Root-relative URLs (/fonts, /resume.pdf) need a web root, so print a temp copy with them rewritten.
+# ---------------------------------------------------------------- PDF from the job pipeline
+# resume.pdf is the pipeline's resume for a generic role at Dan's level (generate_pdf.py writes pdf_resume.json),
+# rendered with the pipeline's render_resume.py: one page at the largest size from 11pt down to 10pt.
 tmpdir = tempfile.mkdtemp()
-root_url = "file:///" + ROOT.replace("\\", "/").lstrip("/") + "/"
-tmp_html = os.path.join(tmpdir, "resume.html")
-open(tmp_html, "w", encoding="utf-8").write(
-    page.replace("url('/fonts/", f"url('{root_url}fonts/").replace('href="/', f'href="{SITE}/'))
+pdf_src = os.path.join(tmpdir, "resume.json")
+json.dump(json.load(open(os.path.join(HERE, "pdf_resume.json"), encoding="utf-8"))["resume"],
+          open(pdf_src, "w", encoding="utf-8"), ensure_ascii=False)
 pdf_path = os.path.join(ROOT, "resume.pdf")
-subprocess.run([browser, "--headless=new", "--disable-gpu", "--no-pdf-header-footer",
-                f"--user-data-dir={os.path.join(tmpdir, 'profile')}",
-                f"--print-to-pdf={pdf_path}", "file:///" + tmp_html.replace("\\", "/")],
-               check=True, capture_output=True, timeout=120)
+p = subprocess.run([sys.executable, os.path.join(HERE, "render_resume.py"), pdf_src, pdf_path],
+                   capture_output=True, text=True, timeout=120, env={**os.environ, "PYTHONUTF8": "1"})
 shutil.rmtree(tmpdir, ignore_errors=True)
+if p.returncode != 0:
+    sys.exit("FAIL: render_resume.py: " + (p.stdout + p.stderr).strip()[-300:])
+print(p.stdout.strip())
 
 from pypdf import PdfReader
 reader = PdfReader(pdf_path)
