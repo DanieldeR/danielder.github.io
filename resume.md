@@ -8,7 +8,7 @@ One-page resume: https://derepentigny.ca/resume/ (PDF: https://derepentigny.ca/r
 
 ## Summary
 
-Product leader with 14+ years across infrastructure, platform strategy and enterprise products. Member of Spotify's Core Infrastructure senior leadership group; owns the self-serve compute platform for all of Spotify's backend (including real-time inference), serving 800M+ MAU: delivered ~9% annual savings (tens of millions per year) and raised fleet GPU utilization. Former owner of two B2B product lines ($2M+ ARR); founded Cartographer at Pivotal.
+Product leader with 14+ years across infrastructure, platform strategy and enterprise products. Member of Spotify's Core Infrastructure senior leadership group; owns the self-serve compute platform for all of Spotify's backend (including real-time inference), serving 800M+ MAU: delivered ~9% annual savings and raised fleet GPU utilization. Former owner of two B2B product lines ($2M+ ARR); founded Cartographer at Pivotal.
 
 Track record taking infrastructure products from zero to scale, defining the policies that govern how workloads are scheduled, prioritized and allocated, and making clear trade-offs between reliability and cost.
 
@@ -21,7 +21,7 @@ Builds and mentors PM teams in fast-moving, ambiguous environments.
 Own product for Spotify's core infrastructure across 9 teams: CDN, core networking (VPCs, cross-cloud, VPN), service mesh (xDS), Envoy-based edge proxy, compute (Kubernetes/GKE, GCE, edge), declarative infrastructure (Config Connector), database infrastructure (Bigtable, BigQuery), client connectivity SDKs, and performance and cost optimization.
 
 - Co-lead Spotify's Core Infrastructure product area (9 teams, ~60 people) with a Senior Engineering Manager, accountable for strategy and cost-versus-reliability trade-offs across compute, GPUs, networking, CDN and storage; manage 3 PMs
-- Delivered ~9% annual savings (tens of millions per year) on cloud infrastructure, primarily GCP, while maintaining 99.95% availability
+- Delivered ~9% annual savings on cloud infrastructure, primarily GCP, while maintaining 99.95% availability
 - Built a self-serve GPU pool that centralizes all of Spotify's GPU capacity, so every training and inference workload runs through it; automated right-sizing repacks over-provisioned workloads, raising fleet GPU utilization amid scarcity
 - Built Spotify's MCP gateway, serving 100+ tools and millions of calls a month to every employee, with AI guardrails and agent identity on gRPC
 - Led CPU business-continuity planning for a no-growth capacity scenario: ranked ~5,000 services by business importance (RPS, call-chain position, pod utilization) and re-engineered Spotify to fail closed, so it can shed 30% of compute with minimal user impact
@@ -42,7 +42,7 @@ Own product for Spotify's core infrastructure across 9 teams: CDN, core networki
 Product lead for Spotify's backend compute (Kubernetes) platform and production networking.
 
 - Led the re-creation of Spotify's entire backend (5,000+ services across 5 regions) on Dataplane V2 in 6+ months, splitting a flat, single-VPC network into regional VPCs and clearing the path to single-stack IPv6 before IP addresses ran out; mitigated the company's top-ranked risk with no user-facing disruption
-- Delivered multi-million-dollar monthly savings through bin-packing at 99.95% availability; defined quota policies for multi-tenant workloads
+- Delivered significant monthly savings through bin-packing at 99.95% availability; defined quota policies for multi-tenant workloads
 - Drove Spotify-wide IPv6 deployment, coordinating infrastructure, product and security stakeholders
 - Sponsored Spotify's contribution to the Envoy proxy (CNCF) open-source project
 - Led a multi-cloud optionality study on moving Spotify's backend from GCP to AWS, strengthening Spotify's position in cloud contract negotiations

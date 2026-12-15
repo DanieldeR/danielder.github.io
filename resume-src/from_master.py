@@ -13,17 +13,19 @@ import json, re, sys, os
 
 # The site is public: no specific dollar amounts for Spotify (Dan, 2026-12-07). The only dollar
 # amount allowed is Motoinsight's "$2M+ ARR"; DOLLAR catches anything else and stops the build.
-# Dan, 2026-12-15: the cloud-budget size and the GPU utilization figures stay off the site too.
+# Dan, 2026-12-15: the cloud-budget size, the GPU utilization figures and the dollar scale of the
+# savings ("tens of millions", "multi-million-dollar") stay off the site too.
 # The master keeps them for private applications; PUBLIC_REWRITES drops them from the public copy,
 # and WITHHELD stops the build if either one gets through.
 ALLOWED_AMOUNTS = ["$2M+ ARR"]
 PUBLIC_REWRITES = [  # (entry id, exact text in the master, public text)
-    ("gpm-savings", " on a nine-figure cloud budget, primarily GCP,", " on cloud infrastructure, primarily GCP,"),
+    ("gpm-savings", " (tens of millions per year) on a nine-figure cloud budget, primarily GCP,", " on cloud infrastructure, primarily GCP,"),
+    ("spm-binpack", "Delivered multi-million-dollar monthly savings", "Delivered significant monthly savings"),
     ("gpm-gpu", "; raised fleet GPU utilization from ~20% to ~45% amid scarcity", "; raised fleet GPU utilization amid scarcity"),
     ("gpm-gpu-scale", ", raising fleet GPU utilization from ~20% to ~45% amid scarcity", ", raising fleet GPU utilization amid scarcity"),
 ]
 DOLLAR = re.compile(r"[$€£]\s?\d|\d\s?(USD|CAD|dollars)\b", re.I)
-WITHHELD = re.compile(r"nine-figure|utilization from ~?\d", re.I)
+WITHHELD = re.compile(r"nine-figure|utilization from ~?\d|tens of millions|multi-million", re.I)
 
 
 def public(text, eid):
@@ -82,7 +84,7 @@ def job(key, spec, context=None, only=None):
 summary_print = (entries["sum-years"]["text"] + " Member of Spotify's Core Infrastructure senior "
                  "leadership group; owns the self-serve compute platform for all of Spotify's backend "
                  "(including real-time inference), serving 800M+ MAU: delivered ~9% annual savings "
-                 "(tens of millions per year) and raised fleet GPU utilization. Former owner of two "
+                 "and raised fleet GPU utilization. Former owner of two "
                  "B2B product lines ($2M+ ARR); founded Cartographer at Pivotal.")
 # Guard: the summary is a rewording of sum-base + sum-years. Fail if sum-base changes.
 assert entries["sum-base"]["text"].startswith("Infrastructure product leader in Spotify's Core Infrastructure"), \

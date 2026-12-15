@@ -4,19 +4,19 @@
   "sha256": "95b9f1f80af49ff6e388a52fd7225d7bc188134f483f31b95c656a31138bad7b"
  },
  "/llms.txt": {
-  "lastmod": "2026-12-15T11:38:41Z",
-  "sha256": "696016373d24691f96ee765e5f9bd22f8b061322c5522aae2b06b3f9d6dddf94"
+  "lastmod": "2026-12-15T11:41:15Z",
+  "sha256": "7f6854d98c44e4a0b4a9deda68c53d5ff04986fe6b5816bd8d18d1f2e5983a98"
  },
  "/resume.md": {
-  "lastmod": "2026-12-15T11:38:41Z",
-  "sha256": "7a060c31776026553b2a479e1b9e605ae3527f62e815f8071dbf258e120f2c8e"
+  "lastmod": "2026-12-15T11:41:15Z",
+  "sha256": "0e9ba5f1fdae8eebda97f62491f25e64817635ee70057bb03bae3ec0758627ef"
  },
  "/resume.pdf": {
-  "lastmod": "2026-12-15T11:38:41Z",
-  "sha256": "4ff8ec33d5a5201fc34a8923ce79479c95d51317c2d59e13844ab635aff9a461"
+  "lastmod": "2026-12-15T11:41:15Z",
+  "sha256": "9b8fee1f7a71dddd720cb2e8251825a0e176d0434cabf7025ef49b3d719732d4"
  },
  "/resume/": {
-  "lastmod": "2026-12-15T11:38:41Z",
-  "sha256": "4ff8ec33d5a5201fc34a8923ce79479c95d51317c2d59e13844ab635aff9a461"
+  "lastmod": "2026-12-15T11:41:15Z",
+  "sha256": "9b8fee1f7a71dddd720cb2e8251825a0e176d0434cabf7025ef49b3d719732d4"
  }
 }

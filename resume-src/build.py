@@ -22,8 +22,9 @@ d = json.load(open(os.path.join(HERE, "resume.json"), encoding="utf-8"))
 # Public site: Spotify money appears only in approved word forms. Motoinsight's ARR is allowed.
 ALLOWED_AMOUNTS = ["$2M+ ARR"]
 DOLLAR = re.compile(r"[$€£]\s?\d|\d\s?(USD|CAD|dollars)\b", re.I)
-# Kept off the site (Dan, 2026-12-15): the cloud-budget size and the GPU utilization figures.
-WITHHELD = re.compile(r"nine-figure|utilization from ~?\d", re.I)
+# Kept off the site (Dan, 2026-12-15): the cloud-budget size, the GPU utilization figures and the
+# dollar scale of the savings.
+WITHHELD = re.compile(r"nine-figure|utilization from ~?\d|tens of millions|multi-million", re.I)
 
 
 def one_page(x):
