@@ -1,0 +1,103 @@
+{
+ "generated_for": "Group Product Manager / Director of Product, Platform and AI Infrastructure",
+ "picks": {
+  "spotify_gpm": [
+   "gpm-colead",
+   "gpm-5000-devs",
+   "gpm-inference-compute",
+   "gpm-cpu-bcp-scale",
+   "gpm-mcp-scale"
+  ],
+  "spotify_spm": [
+   "spm-migration-scale",
+   "spm-compute-unify-short"
+  ],
+  "pivotal": [
+   "piv-cartographer",
+   "piv-partners"
+  ],
+  "motoinsight": [
+   "moto-pnl"
+  ],
+  "gd": [
+   "gd-pm"
+  ]
+ },
+ "resume": {
+  "name": "Daniel de Repentigny",
+  "contact": "Toronto, ON | derepentigny.daniel@gmail.com | [derepentigny.ca](https://derepentigny.ca) | [linkedin.com/in/danielderepentigny](https://ca.linkedin.com/in/danielderepentigny)",
+  "summary": "Product leader with 10 years in product management across platform strategy and enterprise products, building infrastructure products at Spotify and Pivotal. Takes infrastructure products from zero to scale and defines the policies that govern how workloads are scheduled, prioritized and allocated, including GPU capacity for AI/ML teams. Builds and mentors PM teams in fast-moving, ambiguous environments.",
+  "experience": [
+   {
+    "title": "Group Product Manager (Product Area Lead, Core Infrastructure)",
+    "org": "Spotify",
+    "dates": "2025 – Present",
+    "bullets": [
+     "Co-lead Spotify's Core Infrastructure product area (9 teams, ~60 people) with a Senior Engineering Manager, accountable for strategy and cost-versus-reliability trade-offs across compute, GPUs, networking, CDN and storage; manage 3 PMs",
+     "Own the vision and multi-year roadmap for Spotify's core backend platform (compute, scheduling, networking, storage, traffic and declarative infrastructure), used by 5,000+ internal developers",
+     "Own the GPU compute layer that runs all of Spotify's inference (recommendations, vector search and generative AI features); partner with the ML platform team, which runs the serving layer on top, to keep it efficient",
+     "Led CPU business-continuity planning for a no-growth capacity scenario: ranked ~5,000 services by business importance (RPS, call-chain position, pod utilization) and re-engineered Spotify to fail closed, so it can shed 30% of compute with minimal user impact",
+     "Built Spotify's MCP gateway, serving 100+ tools and millions of calls a month to every employee, with AI guardrails and agent identity on gRPC"
+    ]
+   },
+   {
+    "title": "Senior Product Manager, Platform R&D",
+    "org": "Spotify",
+    "dates": "2022 – 2025",
+    "bullets": [
+     "Led the re-creation of Spotify's entire backend (5,000+ services, 5 regions) in 6+ months with no user-facing disruption, mitigating the company's top-ranked risk",
+     "Consolidated Spotify's entire compute surface, several VM and GCE primitives, onto one multi-tenant GKE platform running all 5,000+ backend services, and retired the old primitives"
+    ]
+   },
+   {
+    "title": "Senior Product Manager, Cloud R&D",
+    "org": "Pivotal (acquired by VMware)",
+    "dates": "2019 – 2022",
+    "bullets": [
+     "Founded Cartographer ([cartographer.sh](https://cartographer.sh)), a Kubernetes-native supply-chain product, and took it from 0 to 1 through open-source launch and CNCF donation; it became the core of VMware Tanzu Application Platform",
+     "Brought 5+ early enterprise customers into the partner program; aligned engineering, product, the open-source office and legal without formal authority"
+    ]
+   },
+   {
+    "title": "Product Manager",
+    "org": "Motoinsight",
+    "dates": "2017 – 2019",
+    "bullets": [
+     "Owned two B2B product lines totaling $2M+ ARR: a white-label build-and-price platform sold to multiple automotive customers, and Payment Insights, used by Canada's major banks; contributed to revenue targets"
+    ]
+   },
+   {
+    "title": "Avionics Systems Engineer",
+    "org": "General Dynamics Mission Systems",
+    "dates": "2012 – 2017",
+    "bullets": [
+     "Operated as de facto PM for the CH-148 helicopter's communications subsystems: requirements, design trade-offs and stakeholders across engineering, government and customer"
+    ]
+   }
+  ],
+  "extra_sections": [
+   {
+    "heading": "Talks & Teaching",
+    "groups": [
+     {
+      "label": "Talks",
+      "bullets": [
+       "**Google Cloud Next 2026** – [The Journey to Agentic Applications at Spotify](https://www.googlecloudevents.com/next-vegas/session/3908786/the-journey-to-agentic-applications-at-spotify)",
+       "**KubeCon EU 2024** – [How Spotify Re-Created Our Entire Backend Without Skipping a Beat](https://www.youtube.com/watch?v=Iw5Tox2H87A)",
+       "**TPMA 2026 (workshop)** – [Abductive Product Thinking: The Job AI Can't Take](https://www.tpma.ca/event/abductive-product-thinking-the-job-ai-cant-take)"
+      ]
+     },
+     {
+      "label": "Teaching",
+      "bullets": [
+       "**BrainStation** – Product Management Instructor (2025 – present)",
+       "**University of Texas at Austin** – Product Management Instructor (2021 – 2022)",
+       "**University of Toronto SCS** – Data Science & Analytics Instructor (2019 – 2022)"
+      ]
+     }
+    ]
+   }
+  ],
+  "education": "BSc, Mathematics & Physics, University of Ottawa (2007 – 2011) · Product Management, BrainStation (2017)"
+ }
+}

@@ -3,7 +3,12 @@
 Everything is built from `resume.json`:
 
 - `/resume/` (resume/index.html): the one-page resume as a web page, with a Download PDF button
-- `/resume.pdf`: that page printed by headless Chrome, so the page and the PDF match
+- `/resume.pdf`: the job pipeline's resume for a generic role at Dan's level. `generate_pdf.py` runs the
+  pipeline's selection (Claude picks master entries, Zima's renderer checks the rules) and writes
+  `pdf_resume.json`; the build renders it with the pipeline's `render_resume.py` (one page, 11pt down
+  to 10pt, largest that fits). Entries with withheld facts are hidden from Claude, and the contact
+  line has no phone number. Regenerate with `python resume-src/generate_pdf.py` (needs ssh to zimaos
+  and the claude CLI), then run the build.
 - `/llms.txt`: everything about Dan: `llms_head.md`, `llms_overview.md`, the full resume (every entry),
   `llms_prose.md` (project write-ups, FAQ), the recommended books (`books.json`) and `llms_tail.md`
 - `/resume.md`: the full resume as a standalone markdown file
@@ -18,7 +23,7 @@ P = one-page and full, PO = one-page only, S = full only. No phone number: the s
 After changing the master, the selection or the llms templates:
 
     python resume-src/from_master.py
-    python resume-src/build.py   # needs pypdf and Chrome/Edge
+    python resume-src/build.py   # needs pypdf and reportlab
 
 The build fails if the PDF isn't exactly one page, or if any output has a dollar amount other
 than Motoinsight's ARR (Spotify money only in approved word forms).
