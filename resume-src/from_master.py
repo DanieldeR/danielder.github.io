@@ -11,23 +11,34 @@ Only entries with status confirmed/variant are allowed; anything else stops the 
 """
 import json, re, sys, os
 
-# The site is public: no specific dollar amounts for Spotify (Dan, 2026-12-07). Spotify money
-# appears only in the approved word forms ("nine-figure cloud budget", "tens of millions per
-# year", "multi-million-dollar"). The only dollar amount allowed is Motoinsight's "$2M+ ARR";
-# DOLLAR catches anything else and stops the build.
+# The site is public: no specific dollar amounts for Spotify (Dan, 2026-12-07). The only dollar
+# amount allowed is Motoinsight's "$2M+ ARR"; DOLLAR catches anything else and stops the build.
+# Dan, 2026-12-15: the cloud-budget size and the GPU utilization figures stay off the site too.
+# The master keeps them for private applications; PUBLIC_REWRITES drops them from the public copy,
+# and WITHHELD stops the build if either one gets through.
 ALLOWED_AMOUNTS = ["$2M+ ARR"]
-PUBLIC_REWRITES = []
+PUBLIC_REWRITES = [  # (entry id, exact text in the master, public text)
+    ("gpm-savings", " on a nine-figure cloud budget, primarily GCP,", " on cloud infrastructure, primarily GCP,"),
+    ("gpm-gpu", "; raised fleet GPU utilization from ~20% to ~45% amid scarcity", "; raised fleet GPU utilization amid scarcity"),
+    ("gpm-gpu-scale", ", raising fleet GPU utilization from ~20% to ~45% amid scarcity", ", raising fleet GPU utilization amid scarcity"),
+]
 DOLLAR = re.compile(r"[$€£]\s?\d|\d\s?(USD|CAD|dollars)\b", re.I)
+WITHHELD = re.compile(r"nine-figure|utilization from ~?\d", re.I)
 
 
 def public(text, eid):
-    for old, new in PUBLIC_REWRITES:
-        text = text.replace(old, new)
+    for rid, old, new in PUBLIC_REWRITES:
+        if rid == eid:
+            if old not in text:
+                sys.exit(f"{eid}: public rewrite no longer matches the master text; update PUBLIC_REWRITES")
+            text = text.replace(old, new)
     check = text
     for ok in ALLOWED_AMOUNTS:
         check = check.replace(ok, "")
     if DOLLAR.search(check):
         sys.exit(f"{eid}: contains a dollar amount, which must not be public: {text}")
+    if WITHHELD.search(text):
+        sys.exit(f"{eid}: contains the cloud-budget size or GPU utilization figures, kept off the site: {text}")
     return text
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -71,9 +82,8 @@ def job(key, spec, context=None, only=None):
 summary_print = (entries["sum-years"]["text"] + " Member of Spotify's Core Infrastructure senior "
                  "leadership group; owns the self-serve compute platform for all of Spotify's backend "
                  "(including real-time inference), serving 800M+ MAU: delivered ~9% annual savings "
-                 "(tens of millions per year) on a nine-figure cloud budget and raised fleet GPU "
-                 "utilization from ~20% to ~45%. Former owner of two B2B product lines ($2M+ ARR); "
-                 "founded Cartographer at Pivotal.")
+                 "(tens of millions per year) and raised fleet GPU utilization. Former owner of two "
+                 "B2B product lines ($2M+ ARR); founded Cartographer at Pivotal.")
 # Guard: the summary is a rewording of sum-base + sum-years. Fail if sum-base changes.
 assert entries["sum-base"]["text"].startswith("Infrastructure product leader in Spotify's Core Infrastructure"), \
     "sum-base changed in the master: update summary_print"

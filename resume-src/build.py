@@ -22,6 +22,8 @@ d = json.load(open(os.path.join(HERE, "resume.json"), encoding="utf-8"))
 # Public site: Spotify money appears only in approved word forms. Motoinsight's ARR is allowed.
 ALLOWED_AMOUNTS = ["$2M+ ARR"]
 DOLLAR = re.compile(r"[$€£]\s?\d|\d\s?(USD|CAD|dollars)\b", re.I)
+# Kept off the site (Dan, 2026-12-15): the cloud-budget size and the GPU utilization figures.
+WITHHELD = re.compile(r"nine-figure|utilization from ~?\d", re.I)
 
 
 def one_page(x):
@@ -282,6 +284,10 @@ for name, text in [("resume/index.html", page), ("resume.md", resume_md), ("llms
     hit = DOLLAR.search(text)
     if hit:
         sys.exit(f"FAIL: {name} contains a dollar amount near: {text[max(0, hit.start()-60):hit.end()+20]!r}")
+    hit = WITHHELD.search(text)
+    if hit:
+        sys.exit(f"FAIL: {name} contains the cloud-budget size or GPU utilization figures near: "
+                 f"{text[max(0, hit.start()-60):hit.end()+20]!r}")
 if len(reader.pages) != 1:
     sys.exit(f"FAIL: the PDF is {len(reader.pages)} pages. Cut words from the one-page entries and rebuild.")
 # ---------------------------------------------------------------- sitemap.xml with real lastmod times

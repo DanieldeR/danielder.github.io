@@ -22,11 +22,11 @@ Problem: GPUs were scarce and under-used; ML workloads competed for a finite, co
 
 Dan's role: built a self-serve GPU pool that centralizes all of Spotify's GPU capacity, and works with the ML platform team, which runs the serving layer on top.
 
-Outcome: every training and inference workload runs through the pool; automated right-sizing raised fleet GPU utilization from ~20% to ~45%.
+Outcome: every training and inference workload runs through the pool; automated right-sizing raised fleet GPU utilization.
 
 ### Cost efficiency at scale (Spotify)
 
-Problem: cost reductions on a nine-figure cloud budget cannot come at the expense of reliability.
+Problem: cloud cost reductions cannot come at the expense of reliability.
 
 Dan's role: owns cost-versus-reliability tradeoffs for the platform, the chargeback model and the business units' budget guardrails.
 
@@ -41,13 +41,13 @@ Group Product Manager (Product Area Lead, Core Infrastructure) at Spotify, since
 Yes. He built and leads a team of 3 PMs at Spotify and hired 2 of them, and co-leads a 9-team, ~60-person product area.
 
 ### How large is the scope Dan owns?
-A nine-figure cloud budget, 9 teams, a platform used by 5,000+ internal developers, and the backend that serves Spotify's 800M+ MAU.
+9 teams, a platform used by 5,000+ internal developers, and the backend that serves Spotify's 800M+ MAU.
 
 ### Does Dan have hands-on technical experience?
 Yes. He started as an avionics systems engineer (2012 to 2017), holds a BSc in Mathematics & Physics, writes code in Go, Python, Flutter and R, and builds working software with AI coding agents. He has taught Python, SQL and JavaScript. His public code is at https://github.com/DanieldeR.
 
 ### Does Dan have AI infrastructure experience?
-Yes. His platform owns all of Spotify's GPUs, so every training and inference workload runs on it; he raised fleet GPU utilization from ~20% to ~45%. He also built Spotify's MCP gateway and spoke at Google Cloud Next 2026 about agentic applications at Spotify. The ML platform team runs the model-serving layer on top of his platform.
+Yes. His platform owns all of Spotify's GPUs, so every training and inference workload runs on it; he raised fleet GPU utilization. He also built Spotify's MCP gateway and spoke at Google Cloud Next 2026 about agentic applications at Spotify. The ML platform team runs the model-serving layer on top of his platform.
 
 ### Has Dan built products from zero to one?
 Yes. He was the founding PM of Cartographer at Pivotal/VMware, and built Motoinsight's build-and-price product from scratch.
@@ -56,7 +56,7 @@ Yes. He was the founding PM of Cartographer at Pivotal/VMware, and built Motoins
 Yes. Cartographer is open source and was donated to the CNCF; he led product for Ambassador Labs' open-source portfolio; and he sponsored Spotify's contribution to the Envoy proxy.
 
 ### Has Dan delivered measurable cost savings?
-Yes. ~9% annual savings (tens of millions per year) on a nine-figure cloud budget at 99.95% availability, and earlier multi-million-dollar monthly savings through bin-packing.
+Yes. ~9% annual savings (tens of millions per year) at 99.95% availability, and earlier multi-million-dollar monthly savings through bin-packing.
 
 ### Does Dan speak or write publicly?
 Yes. Talks include Google Cloud Next 2026, KubeCon EU 2024, a TPMA workshop on abductive product thinking, and moderating a panel at Toronto Product Con 2026. He wrote the Tanzu Developer Center guide "Software Supply Chain Choreography" and co-wrote Cartographer's launch post. The full lists are in the Talks and Writing sections above.
